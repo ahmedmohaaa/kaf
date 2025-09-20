@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>الأسئلة الشائعة | شركة تطوير المؤسسات</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family:Arial, sans-serif;
+      background:#f8f9fa;
+      color:#333;
+      line-height:1.6;
+    }
+
+    /* ===== Header / Navbar ===== */
+    header{
+      background:#0d6efd;
+      color:#fff;
+      padding:15px 30px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:sticky;
+      top:0;
+      z-index:1000;
+    }
+    .logo{font-size:1.4rem;font-weight:700}
+    nav{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+    nav a{
+      color:#fff;
+      text-decoration:none;
+      padding:8px 12px;
+      border-radius:6px;
+      font-weight:600;
+      transition:background .25s, color .25s;
+    }
+    nav a:hover{background:rgba(255,255,255,0.12)}
+    nav a.active{background:rgba(255,255,255,0.18)}
+
+    /* ===== Hero ===== */
+    .hero{
+      background:
+        linear-gradient(rgba(13,110,253,0.65), rgba(13,110,253,0.65)),
+        url('https://source.unsplash.com/1600x700/?faq,questions') center/cover no-repeat;
+      color:#fff;
+      text-align:center;
+      padding:110px 20px;
+    }
+    .hero h1{font-size:2.4rem;margin-bottom:10px;font-weight:700}
+    .hero p{font-size:1.05rem;margin-bottom:18px;opacity:0.95}
+
+    .container{max-width:1200px;margin:40px auto;padding:0 20px}
+
+    .section-title{
+      color:#0d6efd;
+      font-size:1.9rem;
+      text-align:center;
+      margin-bottom:28px;
+      font-weight:700;
+    }
+
+    /* ===== FAQ Accordion ===== */
+    .faq-item{
+      background:#fff;
+      border-radius:10px;
+      box-shadow:0 6px 18px rgba(13,110,253,0.06);
+      margin-bottom:16px;
+      overflow:hidden;
+      transition:transform .3s,box-shadow .3s;
+    }
+    .faq-item:hover{
+      transform:translateY(-4px);
+      box-shadow:0 12px 25px rgba(13,110,253,0.12);
+    }
+    .faq-question{
+      padding:16px 20px;
+      cursor:pointer;
+      font-weight:700;
+      color:#0d6efd;
+      position:relative;
+    }
+    .faq-question::after{
+      content:'+';
+      position:absolute;
+      right:20px;
+      font-size:1.2rem;
+      transition:transform .3s;
+    }
+    .faq-question.active::after{transform:rotate(45deg);}
+    .faq-answer{
+      display:none;
+      padding:0 20px 16px 20px;
+      color:#555;
+    }
+
+    /* ===== CTA ===== */
+    .cta{
+      text-align:center;
+      background:#0d6efd;
+      color:#fff;
+      padding:40px 20px;
+      border-radius:10px;
+      margin-top:36px;
+    }
+    .cta .btn{
+      background:#fff;color:#0d6efd;padding:10px 18px;border-radius:30px;border:none;font-weight:700;cursor:pointer;
+    }
+
+    footer{
+      background:#0d6efd;color:#fff;text-align:center;padding:18px;margin-top:40px;
+    }
+
+    .btn-top{
+      position:fixed;left:20px;bottom:20px;background:#ffc107;color:#000;padding:10px 14px;border-radius:30px;
+      display:none;cursor:pointer;font-weight:700;z-index:1500;border:none;
+    }
+
+    @media (max-width:720px){
+      .hero{padding:80px 18px}
+      .hero h1{font-size:1.8rem}
+      header{padding:12px 16px}
+      nav{gap:6px}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header / Navbar -->
+  <header>
+    <div class="logo">شعار الشركة</div>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="about.html">من نحن</a>
+      <a href="services.html">الخدمات</a>
+      <a href="portfolio.html">معرض الأعمال</a>
+      <a href="blog.html">الأخبار</a>
+      <a href="team.html">فريق العمل</a>
+      <a href="careers.html">انضم إلينا</a>
+      <a href="faq.html" class="active">الأسئلة الشائعة</a>
+      <a href="contact.html" style="background:#ffc107;color:#000;border-radius:6px;padding:6px 10px">تواصل معنا</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" aria-hidden="false">
+    <h1>الأسئلة الشائعة</h1>
+    <p>هنا ستجد إجابات لأكثر الأسئلة شيوعًا حول خدماتنا ومشاريعنا.</p>
+  </section>
+
+  <!-- Main -->
+  <main class="container" role="main">
+    <h2 class="section-title">أسئلتنا المتكررة</h2>
+
+    <div class="faq-item">
+      <div class="faq-question">ما هي خدمات الشركة الرئيسية؟</div>
+      <div class="faq-answer">نحن نقدم تطوير مواقع الشركات، تصميم واجهات المستخدم، إدارة المشاريع، وحلول تسويقية رقمية شاملة.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">هل تقدمون دعمًا بعد التسليم؟</div>
+      <div class="faq-answer">نعم، نقدم دعمًا فنيًا وصيانة بسيطة بعد تسليم المشروع لضمان استمرارية عمل الموقع بكفاءة.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">ما هي مدة تنفيذ الموقع؟</div>
+      <div class="faq-answer">عادةً مدة الموقع المتوسط (8–12 صفحة) تتراوح بين أسبوعين إلى أربعة أسابيع حسب حجم المحتوى والتعديلات المطلوبة.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">هل تصميمكم متجاوب مع جميع الأجهزة؟</div>
+      <div class="faq-answer">نعم، جميع مواقعنا مصممة لتكون متجاوبة ومرنة لتعمل بشكل ممتاز على الهواتف، الأجهزة اللوحية، والحواسيب.</div>
+    </div>
+
+    <!-- CTA -->
+    <section class="cta" aria-label="دعوة للتواصل">
+      <h3 style="margin-bottom:10px;font-size:1.3rem;font-weight:700">لا تجد إجابتك؟</h3>
+      <p style="margin-bottom:16px;opacity:0.95">تواصل معنا مباشرة وسنجيب على كل استفساراتك بسرعة وكفاءة.</p>
+      <button class="btn" onclick="location.href='contact.html'">تواصل معنا الآن</button>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 جميع الحقوق محفوظة - شركة التطوير
+  </footer>
+
+  <button class="btn-top" id="btnTop">⬆ للأعلى</button>
+
+  <script>
+    const btnTop = document.getElementById('btnTop');
+    window.addEventListener('scroll', () => {
+      btnTop.style.display = window.scrollY > 250 ? 'block' : 'none';
+    });
+    btnTop.addEventListener('click', () => window.scrollTo({top:0,behavior:'smooth'}));
+
+    // FAQ accordion toggle
+    document.querySelectorAll('.faq-question').forEach(q => {
+      q.addEventListener('click', () => {
+        q.classList.toggle('active');
+        const answer = q.nextElementSibling;
+        answer.style.display = answer.style.display === 'block' ? 'none' : 'block';
+      });
+    });
+  </script>
+</body>
+</html>

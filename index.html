@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الرئيسية | شركة تطوير المؤسسات</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f8f9fa;color:#333;line-height:1.6}
+
+/* ===== Header ===== */
+header{
+  background:#0d6efd;color:#fff;padding:15px 30px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:1000
+}
+.logo{font-size:1.4rem;font-weight:700}
+nav{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+nav a{color:#fff;text-decoration:none;padding:8px 12px;border-radius:6px;font-weight:600;transition:background .25s}
+nav a:hover{background:rgba(255,255,255,0.12)}
+nav a.active{background:rgba(255,255,255,0.18)}
+
+/* ===== Hero ===== */
+.hero{
+  background: linear-gradient(rgba(13,110,253,0.65), rgba(13,110,253,0.65)), url('https://source.unsplash.com/1600x700/?office,business') center/cover no-repeat;
+  color:#fff;text-align:center;padding:110px 20px;
+}
+.hero h1{font-size:2.4rem;margin-bottom:10px;font-weight:700}
+.hero p{font-size:1.05rem;margin-bottom:18px;opacity:0.95}
+.hero .btn{background:#ffc107;color:#000;padding:10px 20px;border:none;border-radius:30px;font-weight:700;cursor:pointer;transition:background .3s}
+.hero .btn:hover{background:#e0a800}
+
+/* ===== Sections ===== */
+.container{max-width:1200px;margin:40px auto;padding:0 20px}
+.section{background:#fff;border-radius:10px;padding:25px;margin-bottom:30px;box-shadow:0 6px 18px rgba(13,110,253,0.06);text-align:center}
+.section-title{color:#0d6efd;font-size:1.9rem;margin-bottom:28px;font-weight:700}
+
+/* ===== Services ===== */
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.service-card{background:#f8f9fa;border-radius:10px;padding:20px;transition:transform .3s,box-shadow .3s}
+.service-card:hover{transform:translateY(-8px);box-shadow:0 14px 30px rgba(13,110,253,0.12)}
+.service-card h3{color:#0d6efd;margin-bottom:8px;font-size:1.1rem;font-weight:700}
+.service-card p{color:#555;font-size:0.95rem}
+
+/* ===== CTA ===== */
+.cta{background:#0d6efd;color:#fff;padding:40px 20px;border-radius:10px;margin-top:36px}
+.cta .btn{background:#fff;color:#0d6efd;padding:10px 18px;border-radius:30px;border:none;font-weight:700;cursor:pointer}
+
+/* ===== Footer ===== */
+footer{background:#0d6efd;color:#fff;text-align:center;padding:18px;margin-top:40px}
+
+/* ===== Back to top ===== */
+.btn-top{position:fixed;left:20px;bottom:20px;background:#ffc107;color:#000;padding:10px 14px;border-radius:30px;display:none;cursor:pointer;font-weight:700;z-index:1500;border:none}
+
+@media (max-width:720px){.hero{padding:80px 18px}.hero h1{font-size:1.8rem}header{padding:12px 16px}nav{gap:6px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">شعار الشركة</div>
+  <nav>
+    <a href="index.html" class="active">الرئيسية</a>
+    <a href="about.html">من نحن</a>
+    <a href="services.html">الخدمات</a>
+    <a href="portfolio.html">معرض الأعمال</a>
+    <a href="blog.html">الأخبار</a>
+    <a href="team.html">فريق العمل</a>
+    <a href="careers.html">انضم إلينا</a>
+    <a href="faq.html">الأسئلة الشائعة</a>
+    <a href="contact.html">تواصل معنا</a>
+  </nav>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <h1>نطوّر مؤسستك نحو المستقبل</h1>
+  <p>حلول مبتكرة لتطوير الأعمال وتحسين الأداء المؤسسي</p>
+  <button class="btn" onclick="scrollToServices()">اكتشف خدماتنا</button>
+</section>
+
+<main class="container">
+  <!-- Services -->
+  <div class="section">
+    <h2 class="section-title">خدماتنا</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <h3>تصميم مواقع احترافية</h3>
+        <p>تصميم مواقع جذابة ومتجاوبة تعكس هوية شركتك.</p>
+      </div>
+      <div class="service-card">
+        <h3>تحسين الأداء المؤسسي</h3>
+        <p>حلول تساعد في زيادة كفاءة عملياتك وتحقيق أهدافك.</p>
+      </div>
+      <div class="service-card">
+        <h3>استشارات تطوير الأعمال</h3>
+        <p>خطط استراتيجية لدعم نمو شركتك وتحسين أدائها.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- About -->
+  <div class="section">
+    <h2 class="section-title">من نحن</h2>
+    <p>نحن شركة متخصصة في تطوير المؤسسات والشركات، نقدم حلولاً مبتكرة تناسب احتياجاتك وتساعدك على تحقيق أهدافك بكفاءة واحترافية.</p>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta">
+    <h3 style="margin-bottom:10px">هل ترغب في التواصل معنا؟</h3>
+    <p style="margin-bottom:16px;opacity:0.95">تواصل معنا الآن لبدء رحلتك نحو تطوير أعمالك.</p>
+    <button class="btn" onclick="location.href='contact.html'">تواصل معنا</button>
+  </div>
+</main>
+
+<footer>
+  © 2025 جميع الحقوق محفوظة لشركة تطوير المؤسسات
+</footer>
+
+<button class="btn-top" id="btnTop">⬆ للأعلى</button>
+
+<script>
+function scrollToServices() {
+  document.querySelector('.services-grid').scrollIntoView({behavior:'smooth'});
+}
+
+// Back to top
+const btnTop = document.getElementById('btnTop');
+window.addEventListener('scroll', ()=>{btnTop.style.display = window.scrollY>250?'block':'none';});
+btnTop.addEventListener('click', ()=>window.scrollTo({top:0,behavior:'smooth'}));
+</script>
+</body>
+</html>

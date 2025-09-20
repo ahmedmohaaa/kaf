@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>المدونة | شركة تطوير المؤسسات</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:Arial,sans-serif;background:#f8f9fa;color:#333;line-height:1.6}
+
+    header{
+      background:#0d6efd;color:#fff;padding:15px 30px;
+      display:flex;justify-content:space-between;align-items:center;
+      position:sticky;top:0;z-index:1000;
+    }
+    .logo{font-size:1.4rem;font-weight:700}
+    nav{display:flex;flex-wrap:wrap;gap:10px}
+    nav a{
+      color:#fff;text-decoration:none;padding:8px 12px;border-radius:6px;font-weight:600;
+      transition:background .25s;
+    }
+    nav a:hover{background:rgba(255,255,255,0.12)}
+    nav a.active{background:rgba(255,255,255,0.18)}
+
+    .hero{
+      background:linear-gradient(rgba(13,110,253,0.65),rgba(13,110,253,0.65)),
+      url('https://source.unsplash.com/1600x700/?blog,news') center/cover no-repeat;
+      color:#fff;text-align:center;padding:110px 20px;
+    }
+    .hero h1{font-size:2.4rem;margin-bottom:10px;font-weight:700}
+    .hero p{font-size:1.05rem;opacity:0.95}
+
+    .container{max-width:1100px;margin:40px auto;padding:0 20px}
+    .section-title{color:#0d6efd;font-size:1.9rem;text-align:center;margin-bottom:28px;font-weight:700}
+
+    .blog-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:20px;
+    }
+    .post{
+      background:#fff;border-radius:10px;overflow:hidden;
+      box-shadow:0 6px 18px rgba(13,110,253,0.06);
+      display:flex;flex-direction:column;
+      transition:transform .3s,box-shadow .3s;
+    }
+    .post:hover{transform:translateY(-6px);box-shadow:0 12px 28px rgba(13,110,253,0.12)}
+    .post img{width:100%;height:180px;object-fit:cover}
+    .post-body{padding:18px;flex:1;display:flex;flex-direction:column}
+    .post-title{color:#0d6efd;font-weight:700;margin-bottom:10px;font-size:1.1rem}
+    .post-excerpt{color:#555;flex:1;margin-bottom:12px}
+    .read-more{
+      background:#0d6efd;color:#fff;text-decoration:none;
+      padding:8px 14px;border-radius:8px;font-weight:600;align-self:flex-start;
+      transition:opacity .2s;
+    }
+    .read-more:hover{opacity:.9}
+
+    .cta{
+      text-align:center;background:#0d6efd;color:#fff;
+      padding:40px 20px;border-radius:10px;margin-top:36px;
+    }
+    .cta .btn{
+      background:#fff;color:#0d6efd;padding:10px 18px;border-radius:30px;
+      border:none;font-weight:700;cursor:pointer;
+    }
+
+    footer{background:#0d6efd;color:#fff;text-align:center;padding:18px;margin-top:40px}
+    .btn-top{
+      position:fixed;left:20px;bottom:20px;background:#ffc107;color:#000;
+      padding:10px 14px;border-radius:30px;display:none;cursor:pointer;
+      font-weight:700;border:none;z-index:1500;
+    }
+    @media(max-width:720px){
+      .hero{padding:80px 18px}
+      .hero h1{font-size:1.8rem}
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">شعار الشركة</div>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="about.html">من نحن</a>
+      <a href="services.html">الخدمات</a>
+      <a href="portfolio.html">معرض الأعمال</a>
+      <a href="blog.html" class="active">المدونة</a>
+      <a href="team.html">فريق العمل</a>
+      <a href="careers.html">انضم إلينا</a>
+      <a href="faq.html">الأسئلة الشائعة</a>
+      <a href="contact.html" style="background:#ffc107;color:#000;border-radius:6px;padding:6px 10px">تواصل معنا</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>مدونة الشركة</h1>
+    <p>آخر الأخبار والمقالات حول تطوير المؤسسات والتقنيات الحديثة.</p>
+  </section>
+
+  <main class="container">
+    <h2 class="section-title">أحدث المقالات</h2>
+    <div class="blog-grid">
+      <article class="post">
+        <img src="اختيارات-المطورين-في-تطوير-الويب-ماذا-يجب-أن-تعرف؟.jpg" alt="مقال 1">
+        <div class="post-body">
+          <div class="post-title">5 استراتيجيات لتطوير عملك باستخدام التقنية</div>
+          <div class="post-excerpt">تعرف على أهم الاستراتيجيات التي يمكن أن تعزز نمو شركتك من خلال الحلول التقنية الحديثة.</div>
+          <a href="#" class="read-more">اقرأ المزيد</a>
+        </div>
+      </article>
+      <article class="post">
+        <img src="مهارات-مطور-تطبيقات-الويب.jpg" alt="مقال 2">
+        <div class="post-body">
+          <div class="post-title">كيف تختار مطور ويب لمشروعك القادم</div>
+          <div class="post-excerpt">دليل شامل لاختيار المطور المناسب الذي يتوافق مع أهداف عملك وميزانيتك.</div>
+          <a href="#" class="read-more">اقرأ المزيد</a>
+        </div>
+      </article>
+      <article class="post">
+        <img src="images.jfif" alt="مقال 3">
+        <div class="post-body">
+          <div class="post-title">أهمية الهوية البصرية في مواقع الشركات</div>
+          <div class="post-excerpt">اكتشف كيف تعكس الهوية البصرية احترافية شركتك وتزيد من ثقة العملاء بك.</div>
+          <a href="#" class="read-more">اقرأ المزيد</a>
+        </div>
+      </article>
+      <article class="post">
+        <img src="images (1).jfif" alt="مقال 4">
+        <div class="post-body">
+          <div class="post-title">أحدث أخبار الشركة وإنجازاتنا الأخيرة</div>
+          <div class="post-excerpt">تعرف على آخر المشاريع والإنجازات التي نفذها فريقنا لعملائنا المميزين.</div>
+          <a href="#" class="read-more">اقرأ المزيد</a>
+        </div>
+      </article>
+    </div>
+
+    <section class="cta">
+      <h3 style="margin-bottom:10px;font-size:1.3rem;font-weight:700">هل تريد معرفة المزيد أو التعاون معنا؟</h3>
+      <p style="margin-bottom:16px;opacity:0.95">تابع المدونة دائمًا أو تواصل معنا مباشرة لمناقشة احتياجاتك.</p>
+      <button class="btn" onclick="location.href='contact.html'">تواصل معنا الآن</button>
+    </section>
+  </main>
+
+  <footer>© 2025 جميع الحقوق محفوظة - شركة التطوير</footer>
+  <button class="btn-top" id="btnTop">⬆ للأعلى</button>
+
+  <script>
+    const btnTop=document.getElementById('btnTop');
+    window.addEventListener('scroll',()=>{btnTop.style.display=window.scrollY>250?'block':'none';});
+    btnTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+  </script>
+</body>
+</html>
